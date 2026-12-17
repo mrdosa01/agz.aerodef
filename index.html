@@ -4,9 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#08090C">
-<meta name="description" content="AGZ aerodef tactical micro-ISR systems for denied, indoor and perimeter operations.">
-<title>AGZ aerodef — Tactical Micro-ISR Systems</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%2308090C'/%3E%3Ccircle cx='20' cy='20' r='16' fill='none' stroke='%2310B981' stroke-width='2'/%3E%3Ccircle cx='20' cy='20' r='7' fill='none' stroke='%2310B981' stroke-width='2'/%3E%3Cpath d='M20 20L34 10' stroke='%23D4AF37' stroke-width='2'/%3E%3C/svg%3E">
+<meta name="description" content="AGZ AeroDef tactical micro-ISR systems for denied, indoor and perimeter operations.">
+<title>AGZ AeroDef</title>
+<link rel="icon" type="image/jpeg" href="assets/agz-aerodef-logo.jpeg">
+<link rel="apple-touch-icon" href="assets/agz-aerodef-logo.jpeg">
 <style>
 :root{--bg:#08090C;--bg2:#0E1116;--bg3:#141820;--line:#1F242E;--tx:#E6E9EF;--mut:#8B93A1;--em:#10B981;--em2:#059669;--gold:#D4AF37;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
@@ -26,6 +27,7 @@ p.lead{color:var(--mut);max-width:62ch;margin:0 0 8px}
 nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(8,9,12,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;letter-spacing:-.02em}
+.brand-logo{display:block;height:46px;width:auto;border-radius:4px}
 .brand em{color:var(--gold);font-style:normal}.skip{position:absolute;left:-999px;top:8px;background:var(--em);color:#04130d;padding:8px 14px;border-radius:6px;z-index:50}.skip:focus{left:8px}.btn.sm{padding:9px 16px;font-size:14px;white-space:nowrap}.mb{display:none;background:none;border:1px solid var(--line);color:var(--tx);border-radius:6px;width:42px;height:42px;cursor:pointer;place-items:center}.menu{display:none;border-top:1px solid var(--line);padding:10px 22px 18px}.menu a{display:block;padding:12px 0;color:var(--mut);border-bottom:1px solid var(--line)}.menu a.btn{display:flex;margin-top:14px;width:100%;color:#04130d;border-bottom:0;padding:13px 22px}.menu.open{display:block}
 .links{display:flex;gap:26px;font-size:14px;color:var(--mut)}
 .links a:hover{color:var(--tx)}
@@ -130,8 +132,8 @@ footer .wrap{display:grid;gap:14px}
 <a class="skip" href="#platform">Skip to content</a>
 <nav><div class="wrap">
 <a class="brand" href="#top" aria-label="AGZ aerodef home">
-<svg width="30" height="30" viewBox="0 0 40 40" fill="none" stroke="#10B981" stroke-width="1.6"><circle cx="20" cy="20" r="17"/><circle cx="20" cy="20" r="9"/><path d="M20 20 L34 10" stroke="#D4AF37" stroke-width="2"/><circle cx="20" cy="20" r="2" fill="#10B981"/></svg>
-<span>AGZ<em>.</em>AERODEF</span></a>
+<img class="brand-logo" src="assets/agz-aerodef-logo.jpeg" alt="AGZ AeroDef">
+</a>
 <div class="links"><a href="#platform">Platform</a><a href="#heritage">Heritage</a><a href="#specs">Specs</a><a href="#video">Video Vault</a><a href="#usecases">Use cases</a></div>
 <span class="pill mono"><i></i>EKF3 DUAL-BAND OPERATIONAL</span>
 <a class="btn p sm navcta" href="#contact">Request evaluation</a>
@@ -227,7 +229,7 @@ footer .wrap{display:grid;gap:14px}
 </form></div></section>
 
 <footer><div class="wrap">
-<div class="fr"><span>© <span id="yr">2026</span> AGZ.AERODEF (An AGZ Group Enterprise)</span><span class="mono" id="clock">UTC --:--:--</span></div>
+<div class="fr"><span>© <span id="yr">2026</span> AGZ AeroDef (An AGZ Group Enterprise)</span><span class="mono" id="clock">UTC --:--:--</span></div>
 <div>This website is for information only and carries no classified or export-controlled technical data. System details are shared with verified agencies after review.</div>
 <div class="fr"><span><a href="#platform">Platform</a> &nbsp; <a href="#specs">Specs</a> &nbsp; <a href="#contact">Contact</a></span></div>
 </div></footer>
@@ -288,7 +290,7 @@ function render(k){const u=U[k],i=keys.indexOf(k),pv=U[keys[(i+2)%3]],nx=U[keys[
 view.innerHTML=`<div class="ucp"><div class="wrap"><a class="back" href="#usecases">Back to use cases</a><span class="tag">Operational use case</span><h1>${u.t}</h1><p class="lead">${u.lead}</p><div class="art">${u.svg}</div><p class="body">${u.body}</p><div class="grid3 pts">${u.pts.map(x=>`<div class="card"><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join('')}</div><div class="cta" style="margin-top:34px"><a class="btn p" href="#contact" data-use="${u.use}">Request a field evaluation</a></div><div class="nxt"><a href="#/uc/${keys[(i+2)%3]}">Previous: ${pv.tag}</a><a href="#/uc/${keys[(i+1)%3]}">Next: ${nx.tag}</a></div></div></div>`;
 view.querySelector('[data-use]').onclick=e=>{document.querySelector('[name=use]').value=e.currentTarget.dataset.use}}
 function route(){const m=location.hash.match(/^#\/uc\/(\w+)/);
-if(m&&U[m[1]]){render(m[1]);home.forEach(e=>e.hidden=true);view.hidden=false;document.title=U[m[1]].t+' | AGZ aerodef';window.scrollTo(0,0)}
+if(m&&U[m[1]]){render(m[1]);home.forEach(e=>e.hidden=true);view.hidden=false;document.title=U[m[1]].t+' | AGZ AeroDef';window.scrollTo(0,0)}
 else{const was=!view.hidden;view.hidden=true;home.forEach(e=>e.hidden=false);document.title=base;const id=decodeURIComponent(location.hash.slice(1));const t=id&&!id.startsWith('/')&&document.getElementById(id);if(t)t.scrollIntoView();else if(was)window.scrollTo(0,0)}}
 addEventListener('hashchange',route);route();
 
